@@ -5,9 +5,9 @@
  * Skills are discovered via OpenCode's native skill tool from the symlinked directory.
  *
  * Installation:
- * git clone https://github.com/open-crab-ai/okx-skills ~/.config/opencode/okx-skills
- * ln -s ~/.config/opencode/okx-skills/.opencode/plugins/okx-skills.js ~/.config/opencode/plugins/okx-skills.js
- * ln -s ~/.config/opencode/okx-skills/skills ~/.config/opencode/skills/okx-skills
+ * git clone https://github.com/open-crab-ai/okx-plugin ~/.config/opencode/okx-plugin
+ * ln -s ~/.config/opencode/okx-plugin/.opencode/plugins/okx-plugin.js ~/.config/opencode/plugins/okx-plugin.js
+ * ln -s ~/.config/opencode/okx-plugin/skills ~/.config/opencode/skills/okx-plugin
  */
 import path from 'path';
 import fs from 'fs';

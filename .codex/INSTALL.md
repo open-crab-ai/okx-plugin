@@ -13,7 +13,7 @@ Enable OKX V5 API skills in Codex via native skill discovery. Clone, install the
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/open-crab-ai/okx-skills ~/.codex/okx-skills
+   git clone https://github.com/open-crab-ai/okx-plugin ~/.codex/okx-plugin
    ```
 
 2. **Install the CLI:**
@@ -28,19 +28,19 @@ Enable OKX V5 API skills in Codex via native skill discovery. Clone, install the
 
    ```bash
    mkdir -p ~/.agents/skills
-   ln -s ~/.codex/okx-skills/skills ~/.agents/skills/okx-skills
+   ln -s ~/.codex/okx-plugin/skills ~/.agents/skills/okx-plugin
    ```
 
    **Windows (PowerShell):**
 
    ```powershell
    New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.agents\skills"
-   cmd /c mklink /J "$env:USERPROFILE\.agents\skills\okx-skills" "$env:USERPROFILE\.codex\okx-skills\skills"
+   cmd /c mklink /J "$env:USERPROFILE\.agents\skills\okx-plugin" "$env:USERPROFILE\.codex\okx-plugin\skills"
    ```
 
 4. **Configure API credentials:**
 
-   Create `~/.codex/okx-skills/.env`:
+   Create `~/.codex/okx-plugin/.env`:
 
    ```
    OKX_API_KEY=your-api-key
@@ -56,7 +56,7 @@ Enable OKX V5 API skills in Codex via native skill discovery. Clone, install the
 
 ```bash
 # Check symlink
-ls -la ~/.agents/skills/okx-skills
+ls -la ~/.agents/skills/okx-plugin
 
 # Test CLI (no auth needed)
 okx system status
@@ -93,7 +93,7 @@ You should see 13 skill directories and get valid API responses.
 ## Updating
 
 ```bash
-cd ~/.codex/okx-skills && git pull
+cd ~/.codex/okx-plugin && git pull
 npm install -g okx-trader-cli
 ```
 
@@ -102,12 +102,12 @@ Skills update instantly through the symlink — no need to restart Codex.
 ## Uninstalling
 
 ```bash
-rm ~/.agents/skills/okx-skills
+rm ~/.agents/skills/okx-plugin
 npm unlink -g okx-trader-cli
 ```
 
 Optionally delete the clone:
 
 ```bash
-rm -rf ~/.codex/okx-skills
+rm -rf ~/.codex/okx-plugin
 ```

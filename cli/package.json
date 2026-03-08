@@ -1,6 +1,6 @@
 {
   "name": "okx-trader-cli",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "OKX exchange REST API CLI — spot, futures, options, grid trading. 220+ endpoints. For AI assistants: Claude, Cursor, OpenCode.",
   "bin": {
     "okx": "./src/index.js"
@@ -22,13 +22,13 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/open-crab-ai/okx-skills.git",
+    "url": "https://github.com/open-crab-ai/okx-plugin.git",
     "directory": "cli"
   },
   "bugs": {
-    "url": "https://github.com/open-crab-ai/okx-skills/issues"
+    "url": "https://github.com/open-crab-ai/okx-plugin/issues"
   },
-  "homepage": "https://github.com/open-crab-ai/okx-skills#readme",
+  "homepage": "https://github.com/open-crab-ai/okx-plugin#readme",
   "dependencies": {
     "commander": "^13.1.0",
     "dotenv": "^16.4.7"

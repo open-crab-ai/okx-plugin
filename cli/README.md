@@ -248,13 +248,13 @@ For full parameter reference, run `okx <module> --help` or `okx <module> <comman
 
 ## AI Assistants
 
-This CLI is designed for use with AI coding assistants. For the full skill collection (SKILL.md files, Claude Code plugin, Cursor, OpenCode, etc.), clone the [okx-skills](https://github.com/open-crab-ai/okx-skills) repo.
+This CLI is designed for use with AI coding assistants. For the full skill collection (SKILL.md files, Claude Code plugin, Cursor, OpenCode, etc.), clone the [okx-plugin](https://github.com/open-crab-ai/okx-plugin) repo.
 
 ## Links
 
 - [OKX V5 API Documentation](https://www.okx.com/docs-v5/zh/)
 - [Apply for API Key](https://www.okx.com/account/my-api)
-- [okx-skills on GitHub](https://github.com/open-crab-ai/okx-skills)
+- [okx-plugin on GitHub](https://github.com/open-crab-ai/okx-plugin)
 
 ## License
 

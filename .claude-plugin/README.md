@@ -1,4 +1,4 @@
-# Claude Code Plugin — okx-skills
+# Claude Code Plugin — okx-plugin
 
 ## Overview
 
@@ -43,14 +43,14 @@ The marketplace file follows the `https://anthropic.com/claude-code/marketplace.
 ### Via Marketplace (recommended)
 
 ```
-/plugin marketplace add open-crab-ai/okx-skills
-/plugin install okx-skills
+/plugin marketplace add open-crab-ai/okx-plugin
+/plugin install okx-plugin
 ```
 
 ### Manual
 
 ```bash
-git clone https://github.com/open-crab-ai/okx-skills ~/okx-skills
+git clone https://github.com/open-crab-ai/okx-plugin ~/okx-plugin
 npm install -g okx-trader-cli
 ```
 

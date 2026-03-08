@@ -1,4 +1,4 @@
-# okx-skills
+# okx-plugin
 
 > OKX V5 REST API CLI — crypto trading (spot, futures, options) for AI coding assistants. 220+ endpoints.
 

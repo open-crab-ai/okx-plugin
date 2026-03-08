@@ -2,11 +2,11 @@
 
 ## Install from ClawHub
 
-In OpenClaw, search for `okx-skills` in the ClawHub marketplace, or install directly:
+In OpenClaw, search for `okx-plugin` in the ClawHub marketplace, or install directly:
 
 ```bash
 # Install all 13 OKX skills from ClawHub
-openclaw skills install okx-skills
+openclaw skills install okx-plugin
 ```
 
 After installation, configure your API credentials:
@@ -49,13 +49,13 @@ If you prefer to install from source:
 
 ```bash
 # Clone
-git clone https://github.com/open-crab-ai/okx-skills ~/.openclaw/skills/okx-skills
+git clone https://github.com/open-crab-ai/okx-plugin ~/.openclaw/skills/okx-plugin
 
 # Install CLI
 npm install -g okx-trader-cli
 
 # Configure credentials
-cat > ~/.openclaw/skills/okx-skills/.env << 'EOF'
+cat > ~/.openclaw/skills/okx-plugin/.env << 'EOF'
 OKX_API_KEY=your-api-key
 OKX_SECRET_KEY=your-secret-key
 OKX_PASSPHRASE=your-passphrase
@@ -74,25 +74,25 @@ Restart OpenClaw to discover the skills.
 ## Updating
 
 ```bash
-openclaw skills update okx-skills
+openclaw skills update okx-plugin
 ```
 
 Or if installed from source:
 
 ```bash
-cd ~/.openclaw/skills/okx-skills && git pull
+cd ~/.openclaw/skills/okx-plugin && git pull
 npm install -g okx-trader-cli
 ```
 
 ## Uninstalling
 
 ```bash
-openclaw skills remove okx-skills
+openclaw skills remove okx-plugin
 ```
 
 Or if installed manually:
 
 ```bash
 npm unlink -g okx-trader-cli
-rm -rf ~/.openclaw/skills/okx-skills
+rm -rf ~/.openclaw/skills/okx-plugin
 ```

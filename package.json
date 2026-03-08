@@ -1,5 +1,5 @@
 {
-  "name": "okx-skills",
+  "name": "okx-plugin",
   "version": "1.0.0",
   "description": "OKX V5 REST API skills for AI coding assistants — spot, futures, options, grid trading, copy trading, DCA. Works with Claude Code, Cursor, OpenClaw, GitHub Copilot.",
   "keywords": [
@@ -25,12 +25,12 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/open-crab-ai/okx-skills.git"
+    "url": "https://github.com/open-crab-ai/okx-plugin.git"
   },
   "bugs": {
-    "url": "https://github.com/open-crab-ai/okx-skills/issues"
+    "url": "https://github.com/open-crab-ai/okx-plugin/issues"
   },
-  "homepage": "https://github.com/open-crab-ai/okx-skills#readme",
+  "homepage": "https://github.com/open-crab-ai/okx-plugin#readme",
   "files": [
     "skills/",
     "AGENTS.md",
@@ -39,7 +39,7 @@
     ".cursor-plugin/"
   ],
   "scripts": {
-    "postinstall": "echo '\\n  okx-skills installed!\\n  Install CLI: npm install -g okx-trader-cli\\n  Skills: okx-account, okx-trade, okx-market, okx-public, okx-asset, okx-trading-bot, okx-copy-trading, okx-rubik, okx-rfq, okx-spread, okx-finance, okx-subaccount, okx-system\\n  Docs: https://www.okx.com/docs-v5/zh/\\n'"
+    "postinstall": "echo '\\n  okx-plugin installed!\\n  Install CLI: npm install -g okx-trader-cli\\n  Skills: okx-account, okx-trade, okx-market, okx-public, okx-asset, okx-trading-bot, okx-copy-trading, okx-rubik, okx-rfq, okx-spread, okx-finance, okx-subaccount, okx-system\\n  Docs: https://www.okx.com/docs-v5/zh/\\n'"
   },
   "engines": {
     "node": ">=18"

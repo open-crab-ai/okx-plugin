@@ -12,7 +12,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/open-crab-ai/okx-skills ~/.config/opencode/okx-skills
+git clone https://github.com/open-crab-ai/okx-plugin ~/.config/opencode/okx-plugin
 ```
 
 ### 2. Install the CLI
@@ -27,8 +27,8 @@ Create a symlink so OpenCode discovers the plugin on startup:
 
 ```bash
 mkdir -p ~/.config/opencode/plugins
-rm -f ~/.config/opencode/plugins/okx-skills.js
-ln -s ~/.config/opencode/okx-skills/.opencode/plugins/okx-skills.js ~/.config/opencode/plugins/okx-skills.js
+rm -f ~/.config/opencode/plugins/okx-plugin.js
+ln -s ~/.config/opencode/okx-plugin/.opencode/plugins/okx-plugin.js ~/.config/opencode/plugins/okx-plugin.js
 ```
 
 The plugin injects skill context into OpenCode's system prompt, enabling automatic skill routing.
@@ -39,13 +39,13 @@ Create a symlink so OpenCode's native `skill` tool discovers the skills:
 
 ```bash
 mkdir -p ~/.config/opencode/skills
-rm -rf ~/.config/opencode/skills/okx-skills
-ln -s ~/.config/opencode/okx-skills/skills ~/.config/opencode/skills/okx-skills
+rm -rf ~/.config/opencode/skills/okx-plugin
+ln -s ~/.config/opencode/okx-plugin/skills ~/.config/opencode/skills/okx-plugin
 ```
 
 ### 5. Configure API Credentials
 
-Create `~/.config/opencode/okx-skills/.env`:
+Create `~/.config/opencode/okx-plugin/.env`:
 
 ```
 OKX_API_KEY=your-api-key
@@ -90,8 +90,8 @@ Verify by asking:
 Use OpenCode's native `skill` tool to load a specific skill:
 
 ```
-use skill tool to load okx-skills/okx-market
-use skill tool to load okx-skills/okx-trade
+use skill tool to load okx-plugin/okx-market
+use skill tool to load okx-plugin/okx-trade
 ```
 
 ## Usage Tips
@@ -104,7 +104,7 @@ use skill tool to load okx-skills/okx-trade
 ## Updating
 
 ```bash
-cd ~/.config/opencode/okx-skills && git pull
+cd ~/.config/opencode/okx-plugin && git pull
 npm install -g okx-trader-cli
 ```
 
@@ -114,15 +114,15 @@ Skills update instantly through the symlinks.
 
 ### Plugin not loading
 
-1. Check plugin symlink: `ls -l ~/.config/opencode/plugins/okx-skills.js`
-2. Check source exists: `ls ~/.config/opencode/okx-skills/.opencode/plugins/okx-skills.js`
+1. Check plugin symlink: `ls -l ~/.config/opencode/plugins/okx-plugin.js`
+2. Check source exists: `ls ~/.config/opencode/okx-plugin/.opencode/plugins/okx-plugin.js`
 3. Check OpenCode logs for errors
 4. Make sure you restarted OpenCode after creating the symlink
 
 ### Skills not found
 
-1. Check skills symlink: `ls -l ~/.config/opencode/skills/okx-skills`
-2. Verify it points to: `~/.config/opencode/okx-skills/skills`
+1. Check skills symlink: `ls -l ~/.config/opencode/skills/okx-plugin`
+2. Verify it points to: `~/.config/opencode/okx-plugin/skills`
 3. Use `skill` tool in OpenCode to list discovered skills
 
 ### CLI not found
@@ -133,20 +133,20 @@ Skills update instantly through the symlinks.
 
 ### Authentication errors
 
-1. Verify `.env` file exists: `cat ~/.config/opencode/okx-skills/.env`
+1. Verify `.env` file exists: `cat ~/.config/opencode/okx-plugin/.env`
 2. Check credentials are correct at [OKX API Management](https://www.okx.com/account/my-api)
 3. Ensure API key has the required permissions (Trade, Read) for the endpoint you're calling
 
 ## Uninstalling
 
 ```bash
-rm ~/.config/opencode/plugins/okx-skills.js
-rm ~/.config/opencode/skills/okx-skills
+rm ~/.config/opencode/plugins/okx-plugin.js
+rm ~/.config/opencode/skills/okx-plugin
 npm unlink -g okx-trader-cli
 ```
 
 Optionally delete the clone:
 
 ```bash
-rm -rf ~/.config/opencode/okx-skills
+rm -rf ~/.config/opencode/okx-plugin
 ```
