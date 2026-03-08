@@ -1,0 +1,23 @@
+{
+  "name": "okx-skills",
+  "version": "1.0.0",
+  "skills": [
+    "./skills/"
+  ],
+  "keywords": [
+    "skills",
+    "okx",
+    "trading",
+    "crypto",
+    "spot",
+    "swap",
+    "futures",
+    "options",
+    "account",
+    "market",
+    "grid",
+    "copy-trading",
+    "defi",
+    "staking"
+  ]
+}

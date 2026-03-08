@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18, 20, 22]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Install CLI dependencies
+        working-directory: cli
+        run: npm install
+
+      - name: Verify CLI loads
+        working-directory: cli
+        run: node src/index.js --help
+
+      - name: Test public API (no auth)
+        working-directory: cli
+        run: |
+          node src/index.js public time
+          node src/index.js market ticker --instId BTC-USDT
+
+      - name: Verify all skills exist
+        run: |
+          for skill in okx-account okx-trade okx-market okx-public okx-asset okx-trading-bot okx-copy-trading okx-rubik okx-rfq okx-spread okx-finance okx-subaccount okx-system; do
+            test -f "skills/$skill/SKILL.md" || (echo "Missing: skills/$skill/SKILL.md" && exit 1)
+          done
+          echo "All 13 skills verified."

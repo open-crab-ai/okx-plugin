@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "AGENTS.md",
+    "skills/okx-account/SKILL.md",
+    "skills/okx-trade/SKILL.md",
+    "skills/okx-market/SKILL.md",
+    "skills/okx-public/SKILL.md",
+    "skills/okx-asset/SKILL.md",
+    "skills/okx-trading-bot/SKILL.md",
+    "skills/okx-copy-trading/SKILL.md",
+    "skills/okx-rubik/SKILL.md",
+    "skills/okx-rfq/SKILL.md",
+    "skills/okx-spread/SKILL.md",
+    "skills/okx-finance/SKILL.md",
+    "skills/okx-subaccount/SKILL.md",
+    "skills/okx-system/SKILL.md"
+  ]
+}

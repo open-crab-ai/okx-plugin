@@ -1,0 +1,32 @@
+name: okx-skills
+version: 1.0.0
+schema: v1
+
+context:
+  - provider: file
+    params:
+      files:
+        - AGENTS.md
+        - skills/okx-account/SKILL.md
+        - skills/okx-trade/SKILL.md
+        - skills/okx-market/SKILL.md
+        - skills/okx-public/SKILL.md
+        - skills/okx-asset/SKILL.md
+        - skills/okx-trading-bot/SKILL.md
+        - skills/okx-copy-trading/SKILL.md
+        - skills/okx-rubik/SKILL.md
+        - skills/okx-rfq/SKILL.md
+        - skills/okx-spread/SKILL.md
+        - skills/okx-finance/SKILL.md
+        - skills/okx-subaccount/SKILL.md
+        - skills/okx-system/SKILL.md
+
+rules:
+  - >
+    You have access to the `okx` CLI tool wrapping the complete OKX V5 REST API
+    (220+ endpoints, 13 modules). Use `okx <module> <command> [options]` to
+    execute operations. Option names match the API docs exactly (--instId,
+    --tdMode, --ordType). Public endpoints (market, public, rubik, system) need
+    no auth. Private endpoints require OKX_API_KEY, OKX_SECRET_KEY, and
+    OKX_PASSPHRASE in .env or environment variables. Use --simulated for demo
+    trading. Consult skills/okx-<module>/SKILL.md for full parameter references.

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "okx-skills",
+  "description": "OKX V5 REST API skills for AI coding assistants — complete trading API covering account, orders, market data, funding, trading bots, copy trading, analytics, and more",
+  "owner": {
+    "name": "open-crab-ai"
+  },
+  "metadata": {
+    "description": "13 skills covering 220+ OKX V5 REST API endpoints for spot, derivatives, grid trading, copy trading, staking, and more"
+  },
+  "plugins": [
+    {
+      "name": "okx-skills",
+      "source": "./",
+      "description": "13 OKX V5 API skills — trading account, order management, market data, public data, funding, grid/signal/DCA bots, copy trading, block trading, spread trading, analytics, financial products, sub-accounts, and system status",
+      "version": "1.0.0",
+      "author": {
+        "name": "open-crab-ai"
+      },
+      "homepage": "https://www.okx.com/docs-v5/zh/",
+      "license": "Apache-2.0",
+      "keywords": [
+        "skills",
+        "okx",
+        "trading",
+        "crypto",
+        "spot",
+        "swap",
+        "futures",
+        "options",
+        "grid",
+        "copy-trading",
+        "staking",
+        "market-data",
+        "defi"
+      ],
+      "category": "trading",
+      "tags": [
+        "skills",
+        "trading",
+        "crypto",
+        "account",
+        "orders",
+        "market",
+        "funding",
+        "grid",
+        "signal",
+        "dca",
+        "staking"
+      ],
+      "strict": false
+    }
+  ]
+}

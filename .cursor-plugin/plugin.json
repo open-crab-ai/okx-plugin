@@ -1,0 +1,27 @@
+{
+  "name": "okx-skills",
+  "description": "OKX V5 REST API skills — complete trading API for AI coding assistants covering account, orders, market data, funding, trading bots, copy trading, analytics, staking, and more",
+  "version": "1.0.0",
+  "author": {
+    "name": "open-crab-ai"
+  },
+  "homepage": "https://www.okx.com/docs-v5/zh/",
+  "repository": "https://github.com/open-crab-ai/okx-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "okx",
+    "trading",
+    "crypto",
+    "spot",
+    "swap",
+    "futures",
+    "options",
+    "grid",
+    "copy-trading",
+    "staking",
+    "market-data",
+    "account",
+    "defi"
+  ],
+  "skills": ["./skills/"]
+}

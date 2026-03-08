@@ -1,0 +1,46 @@
+# OKX V5 API Skills
+
+You have access to the `okx` CLI tool that wraps the complete OKX V5 REST API (220+ endpoints across 13 modules).
+
+## Command Format
+
+```
+okx <module> <command> [options]
+```
+
+Option names match the OKX V5 API docs exactly (e.g. `--instId`, `--tdMode`, `--ordType`).
+
+## Modules
+
+- **account** — Balance, positions, leverage, margin, bills, risk (auth required)
+- **trade** — Place/cancel/amend orders, batch ops, algo orders: TP/SL, trailing, TWAP (auth required)
+- **market** — Tickers, order book, K-line/candles, trades, index prices (no auth)
+- **public** — Instruments, funding rates, open interest, mark price (no auth)
+- **asset** — Funding balance, transfers, deposits, withdrawals (auth required)
+- **trading-bot** — Grid trading, signal trading, recurring buy/DCA (auth required)
+- **copy-trading** — Lead/follow traders, profit sharing (auth required)
+- **rubik** — Analytics: long/short ratios, taker volume, OI history (no auth)
+- **rfq** — Block trading: RFQ, quotes, counterparties (auth required)
+- **spread** — Spread trading: orders, instruments (auth required)
+- **finance** — Staking, savings, flexible loans (auth required)
+- **subaccount** — Sub-account management (auth required)
+- **system** — System status, maintenance (no auth)
+
+## Examples
+
+```bash
+okx market ticker --instId BTC-USDT
+okx market candles --instId BTC-USDT --bar 1H --limit 24
+okx account balance
+okx trade order --instId BTC-USDT --tdMode cash --side buy --ordType market --sz 100 --tgtCcy quote_ccy
+okx asset balances
+okx asset transfer --ccy USDT --amt 1000 --from 6 --to 18
+```
+
+## Authentication
+
+Credentials from `.env` or env vars: `OKX_API_KEY`, `OKX_SECRET_KEY`, `OKX_PASSPHRASE`. Use `--simulated` for demo trading.
+
+## Detailed References
+
+Each module has a `SKILL.md` in `skills/okx-<module>/` with full parameter docs. Read the relevant SKILL.md before using a module for the first time.
